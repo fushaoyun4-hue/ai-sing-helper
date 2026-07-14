@@ -1,0 +1,28 @@
+node_modules/
+android/.gradle/
+android/app/build/
+android/build/
+.expo/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tgz
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+~*
+# EAS
+.easignore
+# Temp files
+_gh_setup.ps1
+_git_setup.ps1
+_git_push.ps1
